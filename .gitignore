@@ -1,0 +1,95 @@
+# Model files - DON'T PUSH TRAINED MODELS
+*.pth
+*.pkl
+*.h5
+*.pt
+*.onnx
+*.pb
+*.keras
+voice_detector_model*.pth
+voice_model*.pkl
+*_model.pth
+*_model.pkl
+
+# Data directories - DON'T PUSH DATASETS
+data/
+test_data/
+datasets/
+audio_samples/
+training_data/
+validation_data/
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+sample*.mp3
+
+# Plots and visualizations
+plots/
+test_plots/
+*.png
+*.jpg
+*.jpeg
+*.svg
+!README_images/  # If you want to keep readme images
+
+# Results and logs
+test_results.csv
+test_results.txt
+results/
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+virtualenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.bak
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Feature extraction cache
+features.csv
+extracted_features/
+feature_cache/
+
+# API keys (extra safety)
+*key*.json
+credentials*.json
+secrets/
